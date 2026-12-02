@@ -1,6 +1,5 @@
 library(tidyverse)
 
-
 # DATOS -------
 
 ## cloa ----
