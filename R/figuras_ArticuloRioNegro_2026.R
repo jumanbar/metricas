@@ -124,8 +124,8 @@ rng_cdom <- range(c(range(dcdom$in_situ), range(dcdom$value)))
 )
 # ggsave(plot = pcdom, filename = "figures/m-vs-e/cdom.png", width = 110, height = 110, units = "mm")
 
-p <- (pcloa + pcdom + pturb) + plot_layout(widths = c(2, 2, 3))
 pwidth <- 159 # page width in mm
+p <- (pcloa + pcdom + pturb) + plot_layout(widths = c(2, 2, 3.02))
 ggsave("figures/m-vs-e/m-vs-e-todos.png", plot = p,
        width = pwidth, height = pwidth * (0.05 + 2/7), units = "mm", scale = 2.5)
 
